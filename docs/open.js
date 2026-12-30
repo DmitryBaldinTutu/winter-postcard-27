@@ -12,7 +12,7 @@
   }
   let payload;
   try {
-    const response = await fetch('./gift.bin');
+    const response = await fetch('./gift.bin', {cache: 'no-cache'});
     if (!response.ok) throw new Error();
     payload = new Uint8Array(await response.arrayBuffer());
   } catch {
